@@ -5,13 +5,13 @@
 export const person = {
   name: "Alejandro Guerra",
   initials: "AG",
-  title: "Junior Software Developer",
+  title: "Junior Software Engineer | Full-Stack Developer",
   location: "Las Palmas de Gran Canaria, Spain",
   tagline:
     "Building reliable software, with curiosity for AI and emerging technology.",
   about: [
     "I care about clear code, solid foundations, and products that people can trust. I enjoy thoughtful system design, practical uses of AI, and picking up a tool when it helps solve a real problem.",
-    "I’m finishing a BSc in Computer Engineering at the University of Las Palmas de Gran Canaria. The final project is written and only the defence is left. I recently worked as a full‑stack intern at Workfactory, building features on a live product and integrating an LLM through the OpenAI API. I’m looking for a role, remote or on-site, in Spain or elsewhere in Europe.",
+    "I’m finishing a BSc in Computer Engineering at the University of Las Palmas de Gran Canaria, with the final-project defence pending. I currently work at TuAgencia365, developing full-stack software and designing internal systems. Previously, I worked as a full-stack intern at Workfactory, building product features and integrating an LLM through the OpenAI API. I’m interested in software engineering opportunities in Spain and across Europe, remote or on-site.",
   ],
   links: {
     email: "alejandroguerraj013@gmail.com",
@@ -31,6 +31,15 @@ export type TimelineEntry = {
 
 /** Chronological story — newest first. Add or remove entries freely. */
 export const timeline: TimelineEntry[] = [
+  {
+    id: "tuagencia365",
+    period: "Nov 2026 – Present",
+    title: "Full-Stack Developer",
+    org: "TuAgencia365",
+    description:
+      "Develop and help organise an internal software product based on employees’ needs. Gather requirements, plan product features, design systems and make technical decisions independently within the company’s existing technology constraints. Develop both frontend and backend features using React and Node.js, and work with Odoo, Hostinger and Railway.",
+    tech: ["React", "Node.js", "Odoo", "Hostinger", "Railway"],
+  },
   {
     id: "tfg",
     period: "Sep 2026 – Present",
@@ -166,6 +175,9 @@ export const technologies: TechCategory[] = [
       "CI/CD",
       "Tailwind CSS",
       "OpenAI API",
+      "Odoo",
+      "Hostinger",
+      "Railway",
       "Cursor",
       "Claude Code",
     ],
